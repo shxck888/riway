@@ -1,0 +1,14 @@
+{
+"altText": "祝全台釣友 2027 新年快樂，竿竿中蝦、天天爆籠", 
+  "type": "flex",
+  "contents":{
+  "type": "bubble",
+  "size": "giga",
+  "hero": {
+    "type": "image",
+    "url": "https://raw.githubusercontent.com/shxck888/riway/refs/heads/main/%E5%85%A8%E6%B0%91%E9%87%A3%E8%9D%A6%202027%20%E6%96%B0%E5%B9%B4%E5%BF%AB%E6%A8%82.001.jpeg",
+    "size": "full",
+    "aspectRatio": "22:22",
+    "aspectMode": "cover"
+  }
+}}
